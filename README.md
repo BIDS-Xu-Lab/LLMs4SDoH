@@ -1,5 +1,5 @@
 # Social determinants of health extraction from clinical notes across institutions using large language models
-This repository contains code and links to LLMs finetuned for extracting SDoH from clinical notes. Two finetuned models trained on combined data from four institutions are made available on HuggingFace (see Inference for links). Check our [paper](https://www.nature.com/articles/s41746-025-01645-8) for more details.
+This repository contains code and links to LLMs finetuned for extracting SDoH from clinical notes. Two finetuned models trained on combined data from four institutions are made available on Hugging Face (see Inference for links). Check our [paper](https://www.nature.com/articles/s41746-025-01645-8) for more details.
 ## Finetune Llama
 The finetuning approach is similar to Stanford Alpaca. For requirements and detailed instructions [check here.](https://github.com/tatsu-lab/stanford_alpaca). Sample data for finetuning -> data/sample_finetune.txt
 Once that is done follow the steps below.
@@ -10,7 +10,7 @@ sh finetune_llama.sh
 2. The finetuned model will be stored in the `--output_dir` path specified in the above script.
 
 ## Inference
-Finetuned models made available on HuggingFace. Sample data for testing ->data/sample_test.txt
+Finetuned models made available on Hugging Face. Sample data for testing ->data/sample_test.txt
 1. Model finetuned on level 1 annotated data - [here](https://huggingface.co/YBXL/SDoH-llama-L1)
 To run inference on the finetuned model, run the following python script in a virtual environment
 ```
