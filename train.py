@@ -26,7 +26,7 @@ from torch.distributed.elastic.multiprocessing.errors import record
 
 
 import os
-os.environ["CUDA_VISIBLE_DEVICES"] = "4,5,6,7"
+os.environ["CUDA_VISIBLE_DEVICES"] = "4,5,6,7" # replace with available cuda devices
 import pdb
 
 IGNORE_INDEX = -100
