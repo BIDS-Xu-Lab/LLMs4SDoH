@@ -1,0 +1,10 @@
+He dropped out in 10-11th grade.	EducationLevel
+Patient reported that she was born in San Antonio Texas.	LocationBornRaised
+Reported very chaotic, unstable childhood.	AdverseChildhood
+He has been married to his same sex partner fro 11 years.	MaritalStatus,SexualOrientation
+Currently he lives with his sister and aunt in an apt.	LivingStatus
+She does not have any friends at this time.	SocialSupport
+Pt reports she is now homeless and lacks support of friends/family.	LivingStatus,SocialSupport
+Patient is a 44 year old African American Female.	Race,BirthSex
+States that she began abusing drugs with peers.	Drug
+Pt is the youngest.	nonSDoH

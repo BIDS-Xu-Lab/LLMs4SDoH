@@ -10,7 +10,7 @@ sh finetune_llama.sh
 2. The finetuned model will be stored in the `--output_dir` path specified in the above script.
 
 ## Inference
-Finetuned models made available on Hugging Face. Sample data for testing ->data/sample_test.txt.
+Finetuned models made available on Hugging Face. 
 1. Model finetuned on level 1 annotated data - [here.](https://huggingface.co/YBXL/SDoH-llama-L1)
 To run inference on this finetuned model, run the following python script:
 ```
